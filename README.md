@@ -1,0 +1,1 @@
+# VotReader Assets
